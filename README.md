@@ -1,4 +1,4 @@
-# Sarvesh P — Personal Portfolio (EdBytes TASK-FSD-01)
+# Ragul G — Personal Portfolio (EdBytes TASK-FSD-01)
 
 A minimal, responsive two-section personal portfolio built by transforming the official EdBytes `TASK-FSD-01` HTML/CSS starter pack (`beginner-20261028`). It uses semantic HTML and pure CSS with zero JavaScript.
 
@@ -23,7 +23,7 @@ task-fsd-01/
 
 ## What I Changed
 
-- Replaced the placeholder header and sample About content in `index.html` with **Sarvesh P**'s introduction, academic details (**B.Tech Computer Science and Business Systems**, **VSB Engineering College**, expected graduation **2028**), and skills list (**Python**, **Java**, **HTML**, **CSS**, **SQL**, **Full Stack Development (Learning)**).
+- Replaced the placeholder header and sample About content in `index.html` with **Ragul G**'s introduction, academic details (**B.Tech Computer Science and Business Systems**, **VSB Engineering College**, expected graduation **2028**), and skills list (**Python**, **Java**, **HTML**, **CSS**, **SQL**, **Full Stack Development (Learning)**).
 - Replaced the placeholder project card with **EduGuard AI – Academic Intelligence Platform**, including its description, platform capability highlights, and supported user roles (**Admin**, **Faculty**, **Students**).
 - Styled the page in `style.css` using a minimal dark navy/black palette (`#060b14` background, `#0c1424` surfaces) with subtle blue accents (`#38bdf8` / `#60a5fa`), clear typographic hierarchy, CSS custom properties, and subtle hover transitions.
 - Added responsive navigation (`About`, `Projects`), a skip-to-content accessibility link, `:focus-visible` outlines, `@media (prefers-reduced-motion: reduce)` handling, and breakpoints at `768px` (tablet) and `480px` (mobile).
